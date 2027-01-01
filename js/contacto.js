@@ -1,5 +1,5 @@
 // ===== RELLENAR AQUÍ =====
-const TELEFONO = ""; // con 34 delante y sin espacios, p. ej. "34600000000"
+const TELEFONO = "34644552971"; // con 34 delante y sin espacios, p. ej. "34600000000"
 const CORREO = "oscarfawdensantos@gmail.com";
 // =========================
 const icono = d => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
@@ -21,4 +21,5 @@ document.getElementById("contacto").innerHTML = `
           : `<p data-en="Coming soon">Pendiente</p>`}
       </div>
     </div>
+    <p class="cv"><a class="enviar cv-es" href="cv/CV-Oscar-Fawden-es.pdf" download>Descargar CV</a><a class="enviar cv-en" href="cv/CV-Oscar-Fawden-en.pdf" download>Download CV</a></p>
   </div>`;
