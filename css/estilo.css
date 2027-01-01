@@ -1,4 +1,5 @@
-:root{--titulo:Anton,Impact,"Haettenschweiler","Arial Narrow",sans-serif-condensed,sans-serif;--fondo:#fff;--tinta:#14213d;--acento:#c4161c;--azul:#0a3d91;--linea:#e3e6ee;--caja:#f5f7fb;--nombre:clamp(4.2rem,11vw,7.4rem);--letra-idioma:3rem}
+@font-face{font-family:Anton;src:url(../fonts/Anton-Regular.ttf) format("truetype");font-display:swap}
+:root{--titulo:Impact,Anton,"Haettenschweiler","Arial Narrow",sans-serif-condensed,sans-serif;--fondo:#fff;--tinta:#14213d;--acento:#c4161c;--azul:#0a3d91;--linea:#e3e6ee;--caja:#f5f7fb;--nombre:clamp(4.2rem,11vw,7.4rem);--letra-idioma:3rem}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 /* shortcut: tipografías del sistema; para una igual en todos los móviles, alojar aquí el archivo de la fuente */
