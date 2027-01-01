@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-en="Uskyos · Sing and write in English · Oscar Fawden Santos">Uskyos · Canta y escribe en inglés · Oscar Fawden Santos</title>
+<meta name="description" content="Música de Uskyos (Oscar Fawden Santos) y ayuda para cantar y escribir canciones en inglés. León y online.">
+<link rel="stylesheet" href="css/estilo.css">
+<link rel="stylesheet" href="css/musica.css">
+</head>
+<body>
+
+<nav class="ancho">
+  <div class="idioma" role="group" aria-label="Idioma / Language"><button type="button" data-lang="es">ES</button><button type="button" data-lang="en">EN</button></div>
+  <div class="enlaces"><a href="index.html" data-en="Classes">Clases</a><a href="musica.html" aria-current="page" data-en="Music">Música</a><a href="#contacto" data-en="Contact">Contacto</a></div>
+</nav>
+
+<header>
+  <h1 class="titular" aria-label="Uskyos"><span class="usky">Usky</span><span class="os">os</span></h1>
+  <div class="ancho escena">
+    <div>
+      <p class="lema" data-en="Sing and write in English">Canta y escribe en inglés</p>
+      <p data-en="I am Oscar Fawden Santos, and as a musician I am Uskyos. I help Spanish singers and songwriters make their English songs sound real.">Soy Oscar Fawden Santos, y como músico soy Uskyos. Ayudo a cantantes y compositores españoles a que sus canciones en inglés suenen de verdad.</p>
+      <p data-en="<b>Qualification:</b> coming soon"><b>Título:</b> pendiente</p>
+      <div class="ondas" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    </div>
+    <div class="plato">
+      <div class="disco"><div><img src="img/uskyos-perfil.jpg" alt="Uskyos"></div></div>
+      <img class="portada-arte" src="img/uskyos-portada.jpg" alt="Ilustración de una calle con un autobús rojo y un hotel">
+    </div>
+  </div>
+</header>
+
+<div class="cinta" aria-hidden="true"><p>Canta en inglés ★ Write your song ★ Letras ★ Pronunciación ★ Uskyos ★ Canta en inglés ★ Write your song ★ Letras ★ Pronunciación ★ Uskyos ★ </p><p>Canta en inglés ★ Write your song ★ Letras ★ Pronunciación ★ Uskyos ★ Canta en inglés ★ Write your song ★ Letras ★ Pronunciación ★ Uskyos ★ </p></div>
+
+<main>
+<section>
+  <div class="ancho aparece">
+    <h2 data-en="How I can help">En qué te ayudo</h2>
+    <div class="rejilla">
+      <div class="caja"><h3 data-en="Writing in English">Componer en inglés</h3><p data-en="We write or polish your songs in English together.">Escribimos o revisamos juntos tus canciones en inglés.</p></div>
+      <div class="caja"><h3 data-en="Sung pronunciation">Pronunciación cantada</h3><p data-en="So your English lyrics are understood and sound right.">Que tu letra en inglés se entienda y suene bien.</p></div>
+      <div class="caja"><h3 data-en="Understanding what you sing">Entender lo que cantas</h3><p data-en="Lyrics transcribed and explained, idioms included.">Transcripción y sentido de letras, con sus expresiones.</p></div>
+    </div>
+    <p class="botones" data-en="I also help English speakers sing and write in Spanish.">También ayudo a cantar y escribir en español a quien habla inglés.</p>
+  </div>
+</section>
+
+<section id="canciones">
+  <div class="ancho aparece">
+    <h2 data-en="My songs">Mis canciones</h2>
+    <div class="rejilla dos" id="lista"></div>
+    <div class="botones perfiles" id="perfiles"></div>
+  </div>
+</section>
+
+<section class="contacto" id="contacto"></section>
+</main>
+
+<footer class="ancho" data-en="The players belong to YouTube and Spotify and may use their cookies.">Los reproductores son de YouTube y Spotify y pueden usar sus cookies.</footer>
+<script src="js/contacto.js"></script>
+<script src="js/canciones.js"></script>
+<script src="js/idioma.js"></script>
+<script>
+const vista = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && e.target.classList.add("visto")));
+document.querySelectorAll(".aparece").forEach(x => vista.observe(x));
+</script>
+</body>
+</html>

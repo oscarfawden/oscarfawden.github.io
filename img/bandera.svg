@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360">
+  <clipPath id="uk"><path d="M0 0H600L0 360Z"/></clipPath>
+  <clipPath id="es"><path d="M600 0V360H0Z"/></clipPath>
+  <g clip-path="url(#uk)">
+    <rect width="600" height="360" fill="#012169"/>
+    <path d="M0 0L600 360" stroke="#fff" stroke-width="72"/>
+    <path d="M0 0L600 360" stroke="#c8102e" stroke-width="28"/>
+    <path d="M300 0V360M0 180H600" stroke="#fff" stroke-width="120"/>
+    <path d="M300 0V360M0 180H600" stroke="#c8102e" stroke-width="72"/>
+  </g>
+  <g clip-path="url(#es)">
+    <rect width="600" height="360" fill="#aa151b"/>
+    <rect y="90" width="600" height="180" fill="#f1bf00"/>
+  </g>
+</svg>
